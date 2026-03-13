@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: #39393b;
+}
+
+
+.fundo{
+    background-color: #39393b;
+    width: 660px;
+    margin: 0 auto;
+}
+
+
+.titulo{
+    color: aliceblue;
+}
+
+
+.flex{
+    display:flex;
+}
+
+
+.rosa{
+    background-color: #FF00FF;
+    padding: 80px;
+    margin: 10px;
+    border-radius: 30px;
+}
+
+
+
+
+.titulo2{
+    color: aliceblue;
+}
+
+
+.alongar{
+    padding-right: 300px;
+}
+
