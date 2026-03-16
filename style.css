@@ -20,13 +20,13 @@ body {
 .titulo {
     color: aliceblue;
 }
+.alongar1{
+    width: 670px;
+}
 
 
 .flex {
     display: flex;
-}
-.bottom{
-    display: bottom;
 }
 
 
@@ -40,17 +40,16 @@ body {
 
 
 
-.titulo2 {
-    color: aliceblue;
-}
 .alongar {
-    width: 450px;
+    width: 420px;
+}
+.alongar1{
+    height: 680px;
+    width: 200px;
 }
 
 
-.titulo3 {
-    color: aliceblue;
-}
+
 .alongar2 {
 
     height: 700px;
@@ -65,89 +64,50 @@ body {
     height: 500px;
 }
 
-
-
-
-.titulo4 {
-    color: aliceblue;
+.b33 {
+    height: 530px;
 }
+
+
+
+
+
 .desalongar{
     width: 200px;
 }
 
 
 
-.titulo5{
-    color: aliceblue;
-}
+
 .alongar3 {
 
     height: 525px;
 }
 
 
-.titulo6{
-    color: aliceblue;
-}
 
 
 
-.titulo7{
-    color: aliceblue;
-}
 
-
-.titulo8{
-    color: aliceblue;
-}
 .alongar4{
-    width: 680px;
+    width: 655px;
 }
 .medida{
-    height: 230px;
+    height: 260px;
 }
 
 
-.titulo9{
-    color: aliceblue;
-}
+
 .esticar{
-    height: 360px;
+    height: 330px;
+}
+.esticar1{
+    height: 350px;
 }
 
-
-.titulo10{
-    color: aliceblue;
+.b6{
+    width: 233px;
 }
-
-
-
-.titulo11{
-    color: aliceblue;
-}
-
-
-
-.titulo12{
-    color: aliceblue;
-}
-
-
-.titulo13{
-    color: aliceblue;
-}
-
-
-.titulo14{
-    color: aliceblue;
-}
-
-
-.titulo15{
-    color: aliceblue;
-}
-
-
-.titulo16{
-    color: aliceblue;
+.diminuir{
+    height: 100px;
 }
