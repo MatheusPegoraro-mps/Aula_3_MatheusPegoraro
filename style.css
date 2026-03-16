@@ -1,33 +1,36 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
 
-body{
+body {
     background-color: #39393b;
 }
 
 
-.fundo{
-    background-color: #39393b;
-    width: 660px;
+.fundo {
+    background-color: #ffffff;
+    width: 730px;
     margin: 0 auto;
 }
 
 
-.titulo{
+.titulo {
     color: aliceblue;
 }
 
 
-.flex{
-    display:flex;
+.flex {
+    display: flex;
+}
+.bottom{
+    display: bottom;
 }
 
 
-.rosa{
+.rosa {
     background-color: #FF00FF;
     padding: 80px;
     margin: 10px;
@@ -37,12 +40,114 @@ body{
 
 
 
-.titulo2{
+.titulo2 {
+    color: aliceblue;
+}
+.alongar {
+    width: 450px;
+}
+
+
+.titulo3 {
+    color: aliceblue;
+}
+.alongar2 {
+
+    height: 700px;
+}
+.b2 {
+    height: 50px;
+}
+.b3 {
+    height: 500px;
+}
+.b4 {
+    height: 500px;
+}
+
+
+
+
+.titulo4 {
+    color: aliceblue;
+}
+.desalongar{
+    width: 200px;
+}
+
+
+
+.titulo5{
+    color: aliceblue;
+}
+.alongar3 {
+
+    height: 525px;
+}
+
+
+.titulo6{
     color: aliceblue;
 }
 
 
-.alongar{
-    padding-right: 300px;
+
+.titulo7{
+    color: aliceblue;
 }
 
+
+.titulo8{
+    color: aliceblue;
+}
+.alongar4{
+    width: 680px;
+}
+.medida{
+    height: 230px;
+}
+
+
+.titulo9{
+    color: aliceblue;
+}
+.esticar{
+    height: 360px;
+}
+
+
+.titulo10{
+    color: aliceblue;
+}
+
+
+
+.titulo11{
+    color: aliceblue;
+}
+
+
+
+.titulo12{
+    color: aliceblue;
+}
+
+
+.titulo13{
+    color: aliceblue;
+}
+
+
+.titulo14{
+    color: aliceblue;
+}
+
+
+.titulo15{
+    color: aliceblue;
+}
+
+
+.titulo16{
+    color: aliceblue;
+}
