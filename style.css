@@ -22,7 +22,7 @@ body {
 }
 
 .alongar1 {
-    width: 670px;
+    padding-right: 670px;
 }
 
 
@@ -42,35 +42,35 @@ body {
 
 
 .alongar {
-    width: 420px;
+    padding-right: 325px;
 }
 
 .alongar1 {
-    height: 680px;
-    width: 200px;
+    padding-bottom: 100px;
+    padding-right: 80px;
 }
 
 
 
 .alongar2 {
 
-    height: 700px;
+    padding-bottom: 700px;
 }
 
 .b2 {
-    height: 50px;
+    padding-bottom: 50px;
 }
 
 .b3 {
-    height: 500px;
+    padding-bottom: 500px;
 }
 
 .b4 {
-    height: 500px;
+    padding-bottom: 500px;
 }
 
 .b33 {
-    height: 530px;
+    padding-bottom: 530px;
 }
 
 
@@ -78,7 +78,7 @@ body {
 
 
 .desalongar {
-    width: 200px;
+    padding-right: 0px;
 }
 
 
@@ -86,7 +86,7 @@ body {
 
 .alongar3 {
 
-    height: 525px;
+    padding-bottom: 525px;
 }
 
 
@@ -95,27 +95,34 @@ body {
 
 
 .alongar4 {
-    width: 655px;
+    padding-right: 550px;
 }
 
 .medida {
-    height: 260px;
+    padding-bottom: 260px;
+}
+
+.alongarzinho{
+    padding-bottom: 200px;
+}
+.alongarzinho2{
+    padding-bottom: 110px;
 }
 
 
 
 .esticar {
-    height: 330px;
+    padding-bottom: 330px;
 }
 
 .esticar1 {
-    height: 380px;
+    padding-bottom: 250px;
 }
 
 .b6 {
-    width: 233px;
+    padding-right: 80px;
 }
 
 .diminuir {
-    height: 100px;
+    padding-bottom: 100px;
 }
